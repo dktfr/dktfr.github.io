@@ -12,6 +12,18 @@
       },
       "icon": "https://dktfr.github.io/app/icon/emojird/icon.png",
       "android": "com.dktfr.emojird.app"
+    },
+    {
+      "id": "slitherlink",
+      "name": {
+        "ko": "Slitherlink",
+        "en": "Slitherlink",
+        "ja": "Slitherlink",
+        "zh-Hans": "Slitherlink",
+        "zh-Hant": "Slitherlink"
+      },
+      "icon": "https://dktfr.github.io/app/icon/slitherlink/icon.png",
+      "android": "com.jbs.slitherlink"
     }
   ]
 }
